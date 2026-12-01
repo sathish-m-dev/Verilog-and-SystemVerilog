@@ -3,8 +3,10 @@
 
 ![Verilog](https://img.shields.io/badge/HDL-Verilog-blue)
 ![VHDL](https://img.shields.io/badge/HDL-VHDL-orange)
+![SystemVerilog](https://img.shields.io/badge/HDL-SystemVerilog-blueviolet)
 ![Vivado](https://img.shields.io/badge/Tool-Xilinx%20Vivado-red)
-![FPGA](https://img.shields.io/badge/Platform-Basys3-green)
+![Basys3](https://img.shields.io/badge/Platform-Basys3-green)
+![RTL Design](https://img.shields.io/badge/Design-RTL-orange)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
 ## About This Repository
