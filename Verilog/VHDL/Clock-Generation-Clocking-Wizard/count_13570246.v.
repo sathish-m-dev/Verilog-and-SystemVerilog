@@ -1,0 +1,16 @@
+module count_13570246 (
+    input clk,
+    input rst,
+    input en,
+    output reg [2:0] Q
+);
+
+    always @(posedge clk or posedge rst)
+    begin
+        if (rst)
+            Q <= 3'b000;
+
+        else if (en)
+            Q <= Q + 1'b1;
+    end
+endmodule
